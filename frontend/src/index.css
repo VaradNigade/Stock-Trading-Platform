@@ -1,0 +1,65 @@
+.nav-link{
+    margin-left: 40px;
+}
+
+.footer a{
+    text-decoration: none;
+    color: #6c757d;
+    display: inline-block;
+    padding: 4px 0;
+}
+
+.footer a:hover {
+  color: #387ed1;
+}
+
+.end a{
+    text-decoration: none;
+    color: #6c757d;
+    padding: 17px;
+}
+
+.end a:hover{
+    color: #387ed1;
+}
+
+#supportHero{
+    background-color: rgb(56,126,209);
+    color: white;
+    padding: 24px 0 60px;
+}
+
+#supportHero a{
+    color: white;
+}
+
+#supportWrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 200px 70px;
+}
+
+#supportContent{
+    --bs-gutter-x: 0; 
+    margin: 0 200px;
+}
+
+#supportHero input{
+    padding: 14px 16px;
+    width: 90%;
+    font-size: 15px;
+    border-radius: 6px;
+    border:none;
+}
+
+#supportContent .small a{
+    margin-right: 12px;
+    display: inline-block;
+    font-size: 15px;
+}
+
+#supportWrapper a{
+    text-align: center;
+}
+
