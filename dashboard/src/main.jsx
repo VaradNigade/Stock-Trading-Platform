@@ -3,14 +3,16 @@ import { createRoot } from 'react-dom/client'
 import {BrowserRouter , Route , Routes} from "react-router-dom";
 import './index.css';
 import Home from "./components/Home";
-
+import { AuthProvider } from "./components/AuthProvider";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
-      <Routes>
-        <Route path="/*" element={<Home/>} />
-      </Routes>
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/*" element={<Home/>} />
+        </Routes>
+      </BrowserRouter>
+    </AuthProvider>
   </StrictMode>,
 )

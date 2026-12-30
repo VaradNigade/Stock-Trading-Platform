@@ -303,19 +303,19 @@ hr {
 }
 
 .profile .avatar {
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
   text-align: center;
   position: relative;
-  font-size: 0.7rem;
-  font-weight: 400;
-  color: rgb(221, 139, 221);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
   justify-content: center;
   align-items: center;
   border-radius: 100%;
   text-align: center;
   display: flex;
-  background: rgb(252, 229, 252);
+  background: #0d6efd;
   margin-right: 8px;
 }
 

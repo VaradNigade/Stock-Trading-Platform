@@ -10,8 +10,10 @@ import SupportPage from './landing_page/support/SupportPage';
 import Navbar from './landing_page/Navbar';
 import Footer from './landing_page/Footer';
 import NotFound from './landing_page/notFound';
+import LoginPage from './landing_page/login/LoginPage';
 
 import {BrowserRouter , Routes , Route} from 'react-router-dom';
+
 
 
 
@@ -20,6 +22,7 @@ createRoot(document.getElementById('root')).render(
     <Navbar/>
     <Routes>
       <Route path="/" element={<HomePage/>}/>
+      <Route path="/login" element={<LoginPage/>}/>
       <Route path="/signup" element={<Signup/>}/>
       <Route path="/about" element={<AboutPage/>}/>
       <Route path="/product" element={<ProductsPage/>}/>

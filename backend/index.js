@@ -4,6 +4,8 @@ const express = require("express");
 const mongoose = require("mongoose");
 const bodyParser = require('body-parser');
 const cors = require('cors');
+const cookieParser = require("cookie-parser");   
+const authRoute = require("./routes/AuthRoute");  
 
 const {HoldingsModel}=require('./model/HoldingsModel');
 const {PositionsModel}=require('./model/PositionsModel');
@@ -14,8 +16,13 @@ const uri = process.env.MONGO_URL;
 
 const app = express();
 
-app.use(cors());
+app.use(cors({                                  
+    origin: ["http://localhost:5173", "http://localhost:5174"],
+    credentials: true,
+}));
 app.use(bodyParser.json());
+app.use(cookieParser());                       
+app.use("/auth", authRoute); 
 
 // app.get('/addHoldings', async(req , res)=>{
 
